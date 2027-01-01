@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/tayyabakmal1/free-startup-credits/main/schema/program.schema.json
+slug: meetful-startup-perks
+company: Meetful
+program: Meetful Startup Perks
+category: productivity
+tags:
+  - video-meetings
+  - ai-notetaker
+  - scheduling
+  - mcp
+  - bootstrapped
+homepage: https://meetful.com
+apply_url: https://meetful.com/perks/funded
+official_source: https://meetful.com/perks/funded
+benefit_type: free-plan
+benefit_summary: 3 months of Meetful Premium free ($30 value per user, zero credit card, no auto-renewal) for startups and 1 month free publicly via meetful.com/perks.
+amount_is_published: true
+amount_max: 30
+currency: USD
+duration_months: 3
+expiry_note: Instant 1-tap claim valid for 3 months from activation; does not auto-renew.
+after_credits: Accounts revert automatically to the Free plan (unlimited meetings and 300 minutes of stored video) with all notes and recordings intact; paid plans start at $10/month.
+tiers:
+  - name: Public Startup Perk
+    amount_max: 10
+    partner_gate: none
+    quote: 1 month of Meetful Premium free ($10 value), no credit card required
+    notes: Available to any founder or team at https://meetful.com/perks.
+  - name: Funded Startup Partner Perk
+    amount_max: 30
+    partner_gate: none
+    quote: 3 months of Meetful Premium free ($30 value per user, zero credit card, zero auto-renewal)
+    notes: Available to early-stage startups, accelerators, and perk portal members at https://meetful.com/perks/funded.
+partner_gate: none
+stages:
+  - pre-seed
+  - seed
+  - series-a
+regions: []
+excluded_regions: []
+regions_basis: unstated
+eligibility_notes: Open globally with zero credit card required. Public 1-month tier requires no funding or partner code; 3-month funded startup tier is open to VC-backed, angel-funded, accelerator, and perk-portal teams via direct claim link.
+application_mechanism: self-serve-form
+requires_sales_call: false
+status: active-self-serve
+status_basis: asserted
+status_quote: Instant 1-tap Google claim — no credit card, no auto-renewal.
+fetch_note: Verified directly on https://meetful.com/perks and https://meetful.com/perks/funded (HTTP 200 SSR HTML).
+last_verified: "2027-01-01"
+verified_by: theguysaccount
+verification_level: verified
+evidence_quote: 3 months of Meetful Premium free ($30 value per user, zero credit card, zero auto-renewal)
+bot_blocked: false
