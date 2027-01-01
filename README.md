@@ -479,6 +479,7 @@ Helpdesks, live chat, knowledge bases and support automation. · [All 7 →](cat
   `🟢 no partner needed` `🆕 new customers only` `amount not published` `⚠️ needs manual check`
   [Details](programs/crisp-startup-program.md) · [Source](https://help.crisp.chat/en/article/how-to-apply-to-the-startup-program-lyfxt4/)
 - **[Front — Front for Startups](https://front.com/pricing)** `⚠️ UNVERIFIED` — No Front startup program page currently exists: the former program URL now permanently redirects to Front's general pricing page, which contains no startup offer.
+- [Feedvote for Startups](https://feedvote.app/startups) - 50% off for early-stage startups (plus a free tier) on customer feedback boards, public roadmaps, and changelogs.
   `amount not published` `⚠️ needs manual check`
   [Details](programs/front-startups.md) · [Source](https://front.com/pricing)
 
